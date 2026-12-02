@@ -1,0 +1,6 @@
+[flake8]
+# Mirrors ruff's defaults (no ruff config is set): line length 88 and the
+# default rule set E4, E7, E9 and F.
+max-line-length = 88
+select = E4,E7,E9,F
+exclude = .venv,.ruff_cache,.git,__pycache__

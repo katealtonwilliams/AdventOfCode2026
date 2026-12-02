@@ -1,5 +1,5 @@
-from pathlib import Path
 from collections import Counter
+from pathlib import Path
 
 PRACTISE_FILE_PATH = Path("day1/day1_practise_input.txt")
 
@@ -8,7 +8,7 @@ REAL_FILE_PATH = Path("day1/day1_real_input.txt")
 
 def read_input(file_name: str) -> Counter:
     with open(file_name) as raw_input:
-        values = [int(line) for line in raw_input.readlines()]
+        values = [int(line) for line in raw_input]
     return Counter(values)
 
 
