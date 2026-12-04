@@ -28,9 +28,7 @@ class GridSystem:
         raw_row, raw_col = np.where(self.grid == "#")
         self.all_trees = [(x, y) for x, y in zip(raw_row, raw_col)]
 
-    def is_valid_tree(
-        self, tree: tuple[int, int]
-    ) -> bool:
+    def is_valid_tree(self, tree: tuple[int, int]) -> bool:
         row, col = tree
         if col < 0 or row < 0:
             return False
